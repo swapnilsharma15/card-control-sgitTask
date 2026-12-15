@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "card-platform-stub\\CardPlatformStub.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "mock-identity-provider\\MockIdentityProvider.csproj",
+        "Action": "Start",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "src\\CardControl.Api\\CardControl.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "tokenisation-stub\\TokenisationStub.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

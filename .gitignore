@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+.vs/
+.idea/
+
+# Bank dev key pair from `jwe-tool keygen`. The private key must never be committed.
+.dev-keys/
+*.pem
+
+# Test output
+TestResults/
